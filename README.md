@@ -172,4 +172,4 @@ Built on Laravel 13, which gets security fixes until March 2028.
 
 ## Copyright
 
-© 2027 James Wachira Wangui. All rights reserved. This code is public so it can be read. Please ask before you copy, use or sell any of it. The Archivo font is under the SIL Open Font License, in `public/fonts/LICENSE.txt`.
+© 2027 Fledge Solutions Limited. All rights reserved. This code is public so it can be read. Please ask before you copy, use or sell any of it. The Archivo font is under the SIL Open Font License, in `public/fonts/LICENSE.txt`.
