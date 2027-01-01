@@ -4,6 +4,8 @@ Time, budgets and engagement control for audit, accounting and advisory firms. E
 
 It answers one question early: **which jobs will run over, and by how much?**
 
+![The partner’s overview on a computer, and a staff member’s on a phone. All firms, people and figures are made up.](docs/preview.png)
+
 ## How it works
 
 1. **Plan.** Create an engagement with a fee, a team and a total budget. The hours are shared across the service’s usual phases.
@@ -167,3 +169,7 @@ They check that firms can’t reach each other’s records, what each role can s
 Invoices, eTIMS, M-Pesa, email reminders, expenses, leave balances, two-step sign-in, and AI beyond timesheet drafts. Links for new people are copied and sent by hand.
 
 Built on Laravel 13, which gets security fixes until March 2028.
+
+## Copyright
+
+© 2027 James Wachira Wangui. All rights reserved. This code is public so it can be read. Please ask before you copy, use or sell any of it. The Archivo font is under the SIL Open Font License, in `public/fonts/LICENSE.txt`.
