@@ -1,0 +1,2 @@
+<x-layout title="Activity"><div class="head"><div><h1>Activity</h1><p>Who changed budgets, fees, rates, people and approvals, and when.</p></div></div>
+<table class="cards"><thead><tr><th>What happened</th><th>Who</th><th class="num">When</th></tr></thead><tbody>@foreach ($items as $a)<tr><td>{{ $a->summary }}</td><td data-l="Who">{{ $a->user?->name ?? 'System' }}</td><td class="num" data-l="When">{{ $a->created_at->format('j M Y, H:i') }}</td></tr>@endforeach</tbody></table><div class="pages">{{ $items->links('pages') }}</div></x-layout>

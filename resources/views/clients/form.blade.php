@@ -1,0 +1,6 @@
+<x-layout :title="$client->exists ? $client->name : 'Add a client'"><div class="head"><h1>{{ $client->exists ? $client->name : 'Add a client' }}</h1></div>
+<form class="form" method="post" action="{{ $client->exists ? route('clients.update', $client) : route('clients.store') }}">@csrf @if ($client->exists) @method('put') @endif
+<x-field name="name" label="Client name" :value="$client->name" required /><div class="two"><x-field name="code" label="Short code" :value="$client->code" hint="2 to 10 letters or numbers. It starts every engagement code." required /><x-field name="industry" label="Industry" :value="$client->industry" /></div>
+<div class="two"><x-field name="contact_name" label="Contact person" :value="$client->contact_name" /><x-field name="email" label="Contact email" type="email" :value="$client->email" /><x-field name="phone" label="Contact phone" type="tel" :value="$client->phone" /></div>
+<label class="check"><input type="checkbox" name="active" value="1" @checked(old('_token') ? old('active') : $client->active)> Active client</label>
+<div class="row"><button class="btn">{{ $client->exists ? 'Save changes' : 'Add client' }}</button><a class="btn plain" href="{{ route('clients.index') }}">Cancel</a></div></form></x-layout>

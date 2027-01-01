@@ -1,0 +1,1 @@
+<p class="key"><span><span class="rail"><b style="width:100%"></b></span>Hours used</span><span><span class="rail"><i style="width:100%"></i></span>Forecast to finish</span><span><span class="rail" style="background:none"><u></u></span>Budget</span></p>
